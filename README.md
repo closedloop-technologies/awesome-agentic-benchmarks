@@ -58,3 +58,8 @@ A curated survey of benchmarks used to evaluate autonomous and semi-autonomous c
 - [Awesome Code LLM](https://github.com/codefuse-ai/Awesome-Code-LLM) – compilation of code-focused language models and related datasets.
 
 These benchmarks collectively trace the evolution from single-function generation to fully autonomous software engineering. High scores on repository-level and interactive benchmarks indicate strong potential for real-world agentic coding assistants.
+
+
+## Benchmarks
+
+- [REFUTE](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) — Scientific critique & epistemic calibration on recent science summaries (Apache-2.0). [Leaderboard](https://huggingface.co/spaces/BGPT-OFFICIAL/refute-leaderboard) · [Technical report](https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/TECHNICAL_REPORT.md) · [Integrators](https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/INTEGRATORS.md)
